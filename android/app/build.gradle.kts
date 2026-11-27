@@ -20,8 +20,8 @@ android {
     }
 
     defaultConfig {
-        // Идентификатор согласован с Aurora-пакетом (ru.tidi.tidi_assistant_flutter) и Keycloak.
-        applicationId = "ru.tidi.tidi_assistant_flutter"
+        // Идентификатор согласован с Aurora-пакетом (ru.tidi.assistant) и Keycloak.
+        applicationId = "ru.tidi.assistant"
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
