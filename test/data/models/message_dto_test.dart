@@ -1,7 +1,7 @@
 // test/data/models/message_dto_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/models/message_dto.dart';
+import 'package:assistant/data/models/message_dto.dart';
 
 void main() {
   // ============================================================

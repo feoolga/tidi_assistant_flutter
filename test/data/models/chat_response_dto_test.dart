@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/models/chat_response_dto.dart';
+import 'package:assistant/data/models/chat_response_dto.dart';
 
 void main() {
   // ============================================================

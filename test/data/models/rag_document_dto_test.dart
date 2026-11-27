@@ -1,7 +1,7 @@
 // test/data/models/rag_document_dto_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/models/rag_document_dto.dart';
+import 'package:assistant/data/models/rag_document_dto.dart';
 
 void main() {
   group('RagDocumentDto.fromJson', () {

@@ -1,8 +1,8 @@
 // test/core/errors/file_exceptions_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/core/errors/app_exception.dart';
-import 'package:tidi_assistant_flutter/core/errors/file_exceptions.dart';
+import 'package:assistant/core/errors/app_exception.dart';
+import 'package:assistant/core/errors/file_exceptions.dart';
 
 void main() {
   // ============================================================

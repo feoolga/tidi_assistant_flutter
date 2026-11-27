@@ -7,11 +7,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
-import 'package:tidi_assistant_flutter/core/errors/business_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/errors/server_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/network/http_client.dart';
-import 'package:tidi_assistant_flutter/data/datasources/remote/chat_api.dart';
-import 'package:tidi_assistant_flutter/data/repositories/chat_repository.dart';
+import 'package:assistant/core/errors/business_exceptions.dart';
+import 'package:assistant/core/errors/server_exceptions.dart';
+import 'package:assistant/core/network/http_client.dart';
+import 'package:assistant/data/datasources/remote/chat_api.dart';
+import 'package:assistant/data/repositories/chat_repository.dart';
 
 void main() {
   setUp(() {

@@ -2,9 +2,9 @@
 
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:tidi_assistant_flutter/data/mappers/message_mapper.dart';
-import 'package:tidi_assistant_flutter/data/models/message_dto.dart';
-import 'package:tidi_assistant_flutter/domain/models/message_status.dart';
+import 'package:assistant/data/mappers/message_mapper.dart';
+import 'package:assistant/data/models/message_dto.dart';
+import 'package:assistant/domain/models/message_status.dart';
 
 void main() {
   // ============================================================

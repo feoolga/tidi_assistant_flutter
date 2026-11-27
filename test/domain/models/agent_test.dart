@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/domain/models/agent.dart';
+import 'package:assistant/domain/models/agent.dart';
 
 void main() {
   group('Agent.toJson', () {

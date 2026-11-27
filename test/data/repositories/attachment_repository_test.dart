@@ -8,11 +8,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
-import 'package:tidi_assistant_flutter/core/errors/file_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/network/http_client.dart';
-import 'package:tidi_assistant_flutter/data/datasources/remote/attachment_api.dart';
-import 'package:tidi_assistant_flutter/data/repositories/attachment_repository.dart';
-import 'package:tidi_assistant_flutter/domain/models/attachment.dart';
+import 'package:assistant/core/errors/file_exceptions.dart';
+import 'package:assistant/core/network/http_client.dart';
+import 'package:assistant/data/datasources/remote/attachment_api.dart';
+import 'package:assistant/data/repositories/attachment_repository.dart';
+import 'package:assistant/domain/models/attachment.dart';
 
 void main() {
   // ============================================================

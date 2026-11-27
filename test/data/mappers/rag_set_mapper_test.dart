@@ -1,11 +1,11 @@
 // test/data/mappers/rag_set_mapper_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/mappers/rag_set_mapper.dart';
-import 'package:tidi_assistant_flutter/data/models/documents_counts_dto.dart';
-import 'package:tidi_assistant_flutter/data/models/rag_config_dto.dart';
-import 'package:tidi_assistant_flutter/data/models/rag_set_dto.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_status.dart';
+import 'package:assistant/data/mappers/rag_set_mapper.dart';
+import 'package:assistant/data/models/documents_counts_dto.dart';
+import 'package:assistant/data/models/rag_config_dto.dart';
+import 'package:assistant/data/models/rag_set_dto.dart';
+import 'package:assistant/domain/models/rag_status.dart';
 
 /// Маркер «не передали параметр».
 ///

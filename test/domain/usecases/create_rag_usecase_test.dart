@@ -8,12 +8,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
-import 'package:tidi_assistant_flutter/core/config/app_config.dart';
-import 'package:tidi_assistant_flutter/core/errors/rag_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/network/http_client.dart';
-import 'package:tidi_assistant_flutter/data/datasources/remote/rag_api.dart';
-import 'package:tidi_assistant_flutter/data/repositories/rag_repository.dart';
-import 'package:tidi_assistant_flutter/domain/usecases/create_rag_usecase.dart';
+import 'package:assistant/core/config/app_config.dart';
+import 'package:assistant/core/errors/rag_exceptions.dart';
+import 'package:assistant/core/network/http_client.dart';
+import 'package:assistant/data/datasources/remote/rag_api.dart';
+import 'package:assistant/data/repositories/rag_repository.dart';
+import 'package:assistant/domain/usecases/create_rag_usecase.dart';
 
 void main() {
   setUp(() {

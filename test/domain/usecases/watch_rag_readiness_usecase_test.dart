@@ -3,11 +3,11 @@
 import 'package:fake_async/fake_async.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:tidi_assistant_flutter/data/repositories/rag_repository.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_config.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_set.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_status.dart';
-import 'package:tidi_assistant_flutter/domain/usecases/watch_rag_readiness_usecase.dart';
+import 'package:assistant/data/repositories/rag_repository.dart';
+import 'package:assistant/domain/models/rag_config.dart';
+import 'package:assistant/domain/models/rag_set.dart';
+import 'package:assistant/domain/models/rag_status.dart';
+import 'package:assistant/domain/usecases/watch_rag_readiness_usecase.dart';
 
 class MockRagRepository extends Mock implements RagRepository {}
 

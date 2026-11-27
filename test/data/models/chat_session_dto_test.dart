@@ -1,7 +1,7 @@
 // test/data/models/chat_session_dto_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/models/chat_session_dto.dart';
+import 'package:assistant/data/models/chat_session_dto.dart';
 
 void main() {
   // ============================================================

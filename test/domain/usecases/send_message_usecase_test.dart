@@ -6,10 +6,10 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 
-import 'package:tidi_assistant_flutter/core/network/http_client.dart';
-import 'package:tidi_assistant_flutter/data/datasources/remote/chat_api.dart';
-import 'package:tidi_assistant_flutter/data/repositories/chat_repository.dart';
-import 'package:tidi_assistant_flutter/domain/usecases/send_message_usecase.dart';
+import 'package:assistant/core/network/http_client.dart';
+import 'package:assistant/data/datasources/remote/chat_api.dart';
+import 'package:assistant/data/repositories/chat_repository.dart';
+import 'package:assistant/domain/usecases/send_message_usecase.dart';
 
 void main() {
   setUp(() {

@@ -1,4 +1,4 @@
-name: tidi_assistant_flutter
+name: assistant
 description: "A new Flutter project."
 organization: "ru.tidi"
 publish_to: "none" # Remove this line if you wish to publish to pub.dev

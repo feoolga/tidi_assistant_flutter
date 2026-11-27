@@ -4,7 +4,7 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:tidi_assistant_flutter/core/network/sse_parser.dart';
+import 'package:assistant/core/network/sse_parser.dart';
 
 /// Тесты для [SseParser].
 ///

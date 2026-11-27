@@ -1,7 +1,7 @@
 // test/core/errors/server_exceptions_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/core/errors/server_exceptions.dart';
+import 'package:assistant/core/errors/server_exceptions.dart';
 
 void main() {
   group('ServerException.clientError', () {

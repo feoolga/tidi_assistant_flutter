@@ -1,11 +1,11 @@
 // test/domain/usecases/start_rag_chat_usecase_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/core/config/app_config.dart';
-import 'package:tidi_assistant_flutter/core/errors/rag_exceptions.dart';
-import 'package:tidi_assistant_flutter/data/repositories/chat_repository.dart';
-import 'package:tidi_assistant_flutter/domain/models/chat_session.dart';
-import 'package:tidi_assistant_flutter/domain/usecases/start_rag_chat_usecase.dart';
+import 'package:assistant/core/config/app_config.dart';
+import 'package:assistant/core/errors/rag_exceptions.dart';
+import 'package:assistant/data/repositories/chat_repository.dart';
+import 'package:assistant/domain/models/chat_session.dart';
+import 'package:assistant/domain/usecases/start_rag_chat_usecase.dart';
 
 // ============================================================
 // FAKE — ПОДМЕНА ChatRepository

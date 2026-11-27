@@ -1,7 +1,7 @@
 // test/domain/models/chat_session_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/domain/models/chat_session.dart';
+import 'package:assistant/domain/models/chat_session.dart';
 
 void main() {
   group('ChatSession.displayTitle', () {

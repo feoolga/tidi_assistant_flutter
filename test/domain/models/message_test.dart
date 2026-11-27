@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/domain/models/attachment.dart';
-import 'package:tidi_assistant_flutter/domain/models/message.dart';
-import 'package:tidi_assistant_flutter/domain/models/message_source.dart';
+import 'package:assistant/domain/models/attachment.dart';
+import 'package:assistant/domain/models/message.dart';
+import 'package:assistant/domain/models/message_source.dart';
 
 void main() {
   // Готовим "эталонное" сообщение, чтобы не писать его в каждом тесте

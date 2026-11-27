@@ -2,8 +2,8 @@
 
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:tidi_assistant_flutter/data/mappers/chat_session_mapper.dart';
-import 'package:tidi_assistant_flutter/data/models/chat_session_dto.dart';
+import 'package:assistant/data/mappers/chat_session_mapper.dart';
+import 'package:assistant/data/models/chat_session_dto.dart';
 
 void main() {
   // ============================================================

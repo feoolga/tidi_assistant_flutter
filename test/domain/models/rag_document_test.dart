@@ -1,8 +1,8 @@
 // test/domain/models/rag_document_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_document.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_document_status.dart';
+import 'package:assistant/domain/models/rag_document.dart';
+import 'package:assistant/domain/models/rag_document_status.dart';
 
 void main() {
   group('RagDocument', () {

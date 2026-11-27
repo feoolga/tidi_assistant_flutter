@@ -3,8 +3,8 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/core/errors/network_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/utils/stream_with_inactivity_timeout.dart';
+import 'package:assistant/core/errors/network_exceptions.dart';
+import 'package:assistant/core/utils/stream_with_inactivity_timeout.dart';
 
 /// Тесты для [InactivityTimeoutTransformer] / [StreamInactivityTimeoutExtension].
 ///

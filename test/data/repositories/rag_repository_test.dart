@@ -5,11 +5,11 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:tidi_assistant_flutter/core/errors/network_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/errors/rag_exceptions.dart';
-import 'package:tidi_assistant_flutter/data/datasources/remote/rag_api.dart';
-import 'package:tidi_assistant_flutter/data/repositories/rag_repository.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_status.dart';
+import 'package:assistant/core/errors/network_exceptions.dart';
+import 'package:assistant/core/errors/rag_exceptions.dart';
+import 'package:assistant/data/datasources/remote/rag_api.dart';
+import 'package:assistant/data/repositories/rag_repository.dart';
+import 'package:assistant/domain/models/rag_status.dart';
 
 // ============================================================
 // FAKE — ПОДМЕНА RagApi

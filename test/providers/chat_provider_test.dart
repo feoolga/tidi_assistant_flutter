@@ -4,20 +4,20 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 
-import 'package:tidi_assistant_flutter/core/errors/business_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/errors/network_exceptions.dart';
-import 'package:tidi_assistant_flutter/data/repositories/chat_repository.dart';
-import 'package:tidi_assistant_flutter/domain/models/agent.dart';
-import 'package:tidi_assistant_flutter/domain/models/attachment.dart';
-import 'package:tidi_assistant_flutter/domain/models/chat_session.dart';
-import 'package:tidi_assistant_flutter/domain/models/message.dart';
-import 'package:tidi_assistant_flutter/domain/models/message_source.dart';
-import 'package:tidi_assistant_flutter/domain/models/message_status.dart';
-import 'package:tidi_assistant_flutter/domain/services/chat_message_sender.dart';
-import 'package:tidi_assistant_flutter/domain/services/chat_stream_event.dart';
-import 'package:tidi_assistant_flutter/providers/agent_provider.dart';
-import 'package:tidi_assistant_flutter/providers/chat_provider.dart';
-import 'package:tidi_assistant_flutter/providers/session_provider.dart';
+import 'package:assistant/core/errors/business_exceptions.dart';
+import 'package:assistant/core/errors/network_exceptions.dart';
+import 'package:assistant/data/repositories/chat_repository.dart';
+import 'package:assistant/domain/models/agent.dart';
+import 'package:assistant/domain/models/attachment.dart';
+import 'package:assistant/domain/models/chat_session.dart';
+import 'package:assistant/domain/models/message.dart';
+import 'package:assistant/domain/models/message_source.dart';
+import 'package:assistant/domain/models/message_status.dart';
+import 'package:assistant/domain/services/chat_message_sender.dart';
+import 'package:assistant/domain/services/chat_stream_event.dart';
+import 'package:assistant/providers/agent_provider.dart';
+import 'package:assistant/providers/chat_provider.dart';
+import 'package:assistant/providers/session_provider.dart';
 
 /// Тесты на `ChatNotifier` — **страховка** перед/после рефакторинга.
 ///

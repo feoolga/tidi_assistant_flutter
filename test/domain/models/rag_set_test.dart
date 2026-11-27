@@ -1,9 +1,9 @@
 // test/domain/models/rag_set_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_config.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_set.dart';
-import 'package:tidi_assistant_flutter/domain/models/rag_status.dart';
+import 'package:assistant/domain/models/rag_config.dart';
+import 'package:assistant/domain/models/rag_set.dart';
+import 'package:assistant/domain/models/rag_status.dart';
 
 void main() {
   // ============================================================

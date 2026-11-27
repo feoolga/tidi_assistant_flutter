@@ -1,7 +1,7 @@
 // test/core/utils/message_id_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/core/utils/message_id.dart';
+import 'package:assistant/core/utils/message_id.dart';
 
 void main() {
   // ============================================================

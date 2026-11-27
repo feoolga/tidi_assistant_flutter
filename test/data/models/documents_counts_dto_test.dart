@@ -1,7 +1,7 @@
 // test/data/models/documents_counts_dto_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/models/documents_counts_dto.dart';
+import 'package:assistant/data/models/documents_counts_dto.dart';
 
 void main() {
   group('DocumentsCountsDto.fromJson', () {

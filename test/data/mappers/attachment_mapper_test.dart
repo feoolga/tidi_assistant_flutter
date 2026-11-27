@@ -1,9 +1,9 @@
 // test/data/mappers/attachment_mapper_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/mappers/attachment_mapper.dart';
-import 'package:tidi_assistant_flutter/data/models/attachment_dto.dart';
-import 'package:tidi_assistant_flutter/domain/models/attachment.dart';
+import 'package:assistant/data/mappers/attachment_mapper.dart';
+import 'package:assistant/data/models/attachment_dto.dart';
+import 'package:assistant/domain/models/attachment.dart';
 
 void main() {
   // ============================================================

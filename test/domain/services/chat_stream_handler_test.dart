@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/models/chat_response_dto.dart';
-import 'package:tidi_assistant_flutter/domain/services/chat_stream_event.dart';
-import 'package:tidi_assistant_flutter/domain/services/chat_stream_handler.dart';
+import 'package:assistant/data/models/chat_response_dto.dart';
+import 'package:assistant/domain/services/chat_stream_event.dart';
+import 'package:assistant/domain/services/chat_stream_handler.dart';
 
 void main() {
   late ChatStreamHandler handler;

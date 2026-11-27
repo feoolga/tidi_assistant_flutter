@@ -3,11 +3,11 @@
 import 'dart:async';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
-import 'package:tidi_assistant_flutter/core/errors/error_handler.dart';
-import 'package:tidi_assistant_flutter/core/errors/file_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/errors/network_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/errors/rag_exceptions.dart';
-import 'package:tidi_assistant_flutter/core/errors/server_exceptions.dart';
+import 'package:assistant/core/errors/error_handler.dart';
+import 'package:assistant/core/errors/file_exceptions.dart';
+import 'package:assistant/core/errors/network_exceptions.dart';
+import 'package:assistant/core/errors/rag_exceptions.dart';
+import 'package:assistant/core/errors/server_exceptions.dart';
 
 void main() {
   // ============================================================

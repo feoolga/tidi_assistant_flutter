@@ -1,7 +1,7 @@
 // test/data/models/attachment_dto_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/data/models/attachment_dto.dart';
+import 'package:assistant/data/models/attachment_dto.dart';
 
 void main() {
   // ============================================================

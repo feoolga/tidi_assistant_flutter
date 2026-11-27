@@ -1,7 +1,7 @@
 // test/core/utils/date_format_test.dart
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tidi_assistant_flutter/core/utils/date_format.dart';
+import 'package:assistant/core/utils/date_format.dart';
 
 void main() {
   // ============================================================
