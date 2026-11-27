@@ -3,11 +3,11 @@ Type=Application
 Name=TiDi Assistant
 Name[ru]=ТиДи Ассистент
 Comment=A new Flutter project.
-Icon=ru.tidi.tidi_assistant_flutter
-Exec=/usr/bin/ru.tidi.tidi_assistant_flutter
+Icon=ru.tidi.assistant
+Exec=/usr/bin/ru.tidi.assistant
 X-Nemo-Application-Type=silica-qt5
 
 [X-Application]
 Permissions=UserDirs
 OrganizationName=ru.tidi
-ApplicationName=tidi_assistant_flutter
+ApplicationName=assistant
