@@ -6,7 +6,7 @@
 %global __requires_exclude %{_flutter_excludes}
 
 Name: %{orgName}.%{appName}%{?flavor}
-Summary: A new Flutter project.
+Summary: ТиДи Ассистент — AI-ассистент
 Version: %{appVersion}
 Release: 1
 License: Proprietary
