@@ -1,53 +1,97 @@
-# ТИДИ - AI Ассистент 🤖
+# ТиДи Ассистент
 
-Мобильное приложение для общения с AI-агентами. Работает на Android и Aurora OS.
+Мобильный Flutter-клиент к master-бэкенду AI-агентов. Платформы: Android и Aurora OS.
 
-## 🚀 Особенности
+## Возможности
 
-- 💬 Чат с AI-ассистентом
-- 🎨 Стильный дизайн в стиле Тиффани
-- 🔄 Поддержка нескольких AI-агентов (в разработке)
-- 📱 Кроссплатформенность (Android + Aurora)
+- чат с AI-агентами из реестра master;
+- потоковые ответы по SSE;
+- история чатов;
+- вложения для `document_chat`;
+- RAG-наборы: создание, загрузка документов, чат по набору, источники;
+- русский интерфейс, Material 3. Цвет Тиффани очень важен для заказчика.
 
-## 🛠 Технологии
+## Стек
 
-- Flutter 3.32.7
-- Dart
-- Material 3 Design
-- Provider/Riverpod (в планах)
+- Flutter 3.32.7, Dart 3.8.1;
+- Riverpod (`flutter_riverpod`);
+- `http` + SSE;
+- `file_picker` — форк для Aurora OS;
+- `flutter_markdown_plus`, `flutter_svg`, `flutter_dotenv`, `logger`;
+- тесты: `flutter_test`, `mocktail`.
 
-## 📦 Установка
+## Архитектура
+
+    screens/widgets → providers → domain → data → core
+
+- `core` — конфиг, сеть, ошибки, логгер;
+- `data` — API, DTO, мапперы, репозитории;
+- `domain` — модели, сервисы, use-case;
+- `providers` — состояние и DI;
+- `screens/widgets` — UI без DTO и сетевых вызовов.
+
+Кодогенерации нет: DTO и `copyWith` пишутся руками.
+
+## Запуск
+
+Требования: Flutter 3.32.7 (stable), Dart 3.8.1.
 
 ```bash
-# 1. Клонировать репозиторий
-git clone https://github.com/ваш-логин/tidi_assistant_flutter.git
-
-# 2. Перейти в папку проекта
+git clone https://github.com/feoolga/tidi_assistant_flutter.git
 cd tidi_assistant_flutter
-
-# 3. Установить зависимости
 flutter pub get
+```
 
-# 4. Запустить приложение
+Создать `.env` по образцу `.env.example`:
+
+Запуск:
+
+```bash
 flutter run
 ```
 
-## 🐧 Запуск на эмуляторе Aurora OS
+Для Android-эмулятора, если master на хосте, используйте
+`http://10.0.2.2:<порт>/api`.
+
+## Aurora OS
+
+Платформенный код — в `aurora/` (CMakeLists.txt, RPM spec, `.desktop`).
 
 ```bash
-# Проверяем, что эмулятор жив
-VBoxManage list runningvms
-
-# Если эмулятор не запущен — стартуем (GUI режим)
 VBoxManage startvm "AuroraOS-5.1.5.105-MB2" --type gui
-
-# Для бесшумной работы в фоне
-VBoxManage startvm "AuroraOS-5.1.5.105-MB2" --type headless
-
-# Проверка SSH-соединения (опционально, для гиков)
-ssh -p 2223 -i ~/AuroraOS/vmshare/ssh/private_keys/sdk defaultuser@localhost
-
-# 3. Запуск приложения
-cd ~/prog/TiDi/tidi_assistant_flutter
-~/.local/opt/flutter/bin/flutter run
 ```
+
+Запуск — `flutter run` с Flutter, установленным на эмуляторе;
+путь зависит от стенда.
+
+## Конфигурация
+
+- URL, таймауты и лимиты — в `lib/core/config/app_config.dart`;
+- `.env` попадает в assets, секретов в нём быть не может;
+- `USER_ID` — временная авторизация, до внедрения OIDC.
+
+## Статус
+
+- OIDC/Keycloak-авторизация не реализована; в коде используется `X-User-Id`.
+- Master уже требует JWT, поэтому работа с текущим боевым контуром не завершена.
+- Отмены активного стрима нет; оффлайн-кэша нет.
+
+## Проверки
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Структура
+
+    lib/
+      core/       конфиг, сеть, ошибки, логгер
+      data/       API, DTO, мапперы, репозитории
+      domain/     модели, сервисы, use-case
+      providers/  состояние и DI
+      screens/    экраны
+      widgets/    виджеты
+      theme/      тема
+    aurora/       платформенный код Aurora OS
+    test/         тесты
