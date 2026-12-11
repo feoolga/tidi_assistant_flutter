@@ -1,0 +1,22 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    // Архив полного README бэкендера. Читать и править — только после
+    // моего явного подтверждения.
+    "permissions": [
+        {
+            "action": "read",
+            "resource": "*readme-backend-full.md",
+            "effect": "ask"
+        },
+        {
+            "action": "edit",
+            "resource": "*readme-backend-full.md",
+            "effect": "deny"
+        },
+        {
+            "action": "shell",
+            "resource": "*readme-backend-full.md*",
+            "effect": "deny"
+        }
+    ]
+}

@@ -57,3 +57,6 @@ ios/Pods/
 # Aurora OS: генерируются тулингом при каждой сборке
 aurora/rpm/defines.inc
 aurora/rpm/requires.inc
+
+# Архив полного README бэкендера: внутренний документ, в публичный репозиторий не идёт
+readme-backend-full.md
